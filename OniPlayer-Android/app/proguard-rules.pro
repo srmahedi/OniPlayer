@@ -19,3 +19,7 @@
 # If you keep the line number information, uncomment this to
 # hide the original source file name.
 #-renamesourcefileattribute SourceFile
+
+# LibVLC relies on JNI class, method, and field lookups (including callbacks from native code).
+-keep class org.videolan.libvlc.** { *; }
+-dontwarn org.videolan.libvlc.**
