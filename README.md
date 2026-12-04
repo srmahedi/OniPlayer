@@ -30,7 +30,7 @@ Rather than compromising with generic wrapper players, OniPlayer has been engine
 
 ---
 
-## Side-by-Side Comparison
+## Side by Side Comparison
 
 | Feature | OniPlayer Android | OniPlayer Windows | OniPlayer Linux |
 | :--- | :--- | :--- | :--- |
